@@ -1,1 +1,1 @@
-print("hi master")
+print("hi")
